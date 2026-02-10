@@ -1,0 +1,20 @@
+# Node modules (dependencias locales, nunca subir)
+node_modules/
+
+# Build output (archivos generados por Vite, no subir)
+build/
+
+# Archivo de pruebas local
+test-local.html
+
+# Archivos de entorno
+.env
+.env.*
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Storybook build
+storybook-static/
+

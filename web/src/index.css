@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background text-white font-sans;
+}
+
+.menu-container {
+  @apply bg-surface rounded-xl shadow-lg p-6 max-w-md w-full mx-auto mt-24 flex flex-col gap-4 border border-primary/30;
+}
+
+.menu-title {
+  @apply text-2xl font-bold text-primary mb-2 text-center;
+}
+
+.menu-option {
+  @apply bg-background hover:bg-primary/20 transition-colors rounded-lg px-4 py-3 cursor-pointer text-lg border border-transparent hover:border-primary;
+}
+
+.menu-option.selected {
+  @apply border-primary bg-primary/10;
+}
+
+.menu-footer {
+  @apply text-xs text-primary/70 text-center mt-4;
+}
